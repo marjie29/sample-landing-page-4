@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AU Truck Relocators | Pro Dashboard</title>
+    <style>
+        :root { --primary: #002d62; --accent: #ffcc00; --text: #333; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; display: flex; height: 100vh; overflow: hidden; }
+        #map-container { flex: 1; background: #e5e3df; position: relative; }
+        .map-overlay { position: absolute; top: 20px; left: 20px; background: white; padding: 10px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        #quote-sidebar { width: 400px; background: #f4f4f4; border-left: 4px solid var(--primary); padding: 30px; overflow-y: auto; }
+        h2 { color: var(--primary); margin-top: 0; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; }
+        input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background: var(--primary); color: white; border: none; padding: 15px; width: 100%; font-size: 1.1rem; cursor: pointer; }
+        button:hover { background: #004080; }
+    </style>
+</head>
+<body>
+    <div id="map-container">
+        <div class="map-overlay">
+            <strong>Action:</strong> Click Origin, then Click Destination on the Map.
+        </div>
+        <div style="height:100%; display:flex; align-items:center; justify-content:center; color:#999;">
+            [Interactive Australia Map API - Route Generation Active]
+        </div>
+    </div>
+
+    <aside id="quote-sidebar">
+        <h2>Instant Logistics Quote</h2>
+        <p>Australia-wide relocation with real-time tracking.</p>
+        <form action="mailto:dispatch@truckrelocators.com.au" method="post" enctype="text/plain">
+            <div class="form-group">
+                <label>Vehicle Type</label>
+                <select name="truck_type">
+                    <option>Prime Mover</option>
+                    <option>Rigid Truck (4x2 / 6x4)</option>
+                    <option>Semi-Trailer Only</option>
+                    <option>Pantech / Box Truck</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Dimensions (L x W x H in Meters)</label>
+                <input type="text" name="dimensions" placeholder="e.g., 12.5 x 2.5 x 4.2">
+            </div>
+            <hr>
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" name="client_name" required>
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="client_email" required>
+            </div>
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" name="client_phone" required>
+            </div>
+            <button type="submit">GET CALL BACK WITHIN 15 MINS</button>
+        </form>
+    </aside>
+</body>
+</html>
